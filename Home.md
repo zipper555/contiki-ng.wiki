@@ -11,7 +11,7 @@ We consider a star topology with nodes being at one hop distance from the Coordi
 
 <img src="/images/dynsched_topo.png" width="250">
 
-
+![Dynamic Scheduling Topology](/images/dynsched_topo.png)
 
 # Dynamic Scheduling example
 
