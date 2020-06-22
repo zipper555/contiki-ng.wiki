@@ -9,9 +9,7 @@ With Dynamic Scheduling, we aim to extend the infrastructure such that the nodes
 
 We consider a star topology with nodes being at one hop distance from the Coordinator. Coordinator, apart from managing the network and taking part in network operations, also interacts with the Network Manager application via serial communication. The Network Manager (NM) application is implemented in python. The user can choose schedules from the NM CLI interface and the same is sent out to the Coordinator, which further communicates the same to all the nodes in the network.
 
-<img src="/images/dynsched_topo.png" width="250">
-
-![Dynamic Scheduling Topology](/images/dynsched_topo.png)
+[[images/dynsched_topo.png]]
 
 # Dynamic Scheduling example
 
