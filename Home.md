@@ -12,6 +12,7 @@ We consider a star topology with nodes being at one hop distance from the Coordi
 <img src="/images/dynsched_topo.png" width="250">
 
 
+
 # Dynamic Scheduling example
 
 An example application that runs the dynamic scheduling infrastructure, is provided along with the implementation. The application is a simple [NullNet](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-NullNet) application, that periodically broadcasts a counter value.
