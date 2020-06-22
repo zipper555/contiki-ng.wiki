@@ -17,7 +17,7 @@ We consider a star topology with nodes being at one hop distance from the Coordi
 
 An example application that runs the dynamic scheduling infrastructure, is provided along with the implementation. The application is a simple [NullNet](https://github.com/contiki-ng/contiki-ng/wiki/Documentation:-NullNet) application, that periodically broadcasts a counter value.
 
-Follow the [Step by step guide](https://gitlab.lrz.de/teaching_zoppi/hiwi-dynsched-sharada/wikis/Step-by-step-guide-for-Dynamic-Scheduling) to run the dynamic scheduling example program built using NullNet.
+Follow the [Step by step guide](https://github.com/zipper555/contiki-ng/wiki/Step-by-step-guide-for-Dynamic-Scheduling) to run the dynamic scheduling example program built using NullNet.
 
 
 # Dynamic Scheduling API implementation
