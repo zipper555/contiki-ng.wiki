@@ -28,7 +28,7 @@ The Dynamic Scheduling implementation consists of the following components
   * The application running at the Coordinator that responds to NM application and communicates the schedule to the nodes in the network.
   * Nodes, which respond to change in schedules sent by the Coordinator and update accordingly.
 
-More information about the implementation details of the API can be found in the API [Documentation](https://gitlab.lrz.de/teaching_zoppi/hiwi-dynsched-sharada/wikis/Documentation).
+More information about the implementation details of the API can be found in the API [Documentation](https://github.com/zipper555/contiki-ng/wiki/API-Documentation).
 
 
 # Contributors
