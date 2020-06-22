@@ -124,9 +124,8 @@ Coordinator is configured with `LINK_TYPE_ADVERTISING` whereas the Nodes are con
 #### Flow Diagram of Dynamic Scheduling infrastructure
 
 
-<center><img src="/images/flow_diagram.png" width="750"></center>
-<center><img src="/images/func_list.png" width="450"></center>
-
+[[/images/flow_diagram.png]]
+[[/images/func_list.png]]
 
 
 
