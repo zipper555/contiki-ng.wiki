@@ -5,6 +5,8 @@ With the current implementation OF 6TiSCH in Contiki-NG, a minimal schedule is p
 
 With Dynamic Scheduling, we aim to extend the infrastructure such that the nodes can dynamically change their Schedules based on the information obtained from the Coordinator. This would help in adapting the network dynamically depending on the application and environment. The Coordinator can collect the necessary data from the nodes and can suggest alternate Schedules for network operation. The Dynamic Scheduling feature enables flexibility in network operation to meet necessary throughput, latency and QoS.
 
+For more information about Contiki-NG please visit [Contiki-NG](https://github.com/contiki-ng/contiki-ng) Github repo.
+
 # Design
 
 We consider a star topology with nodes being at one hop distance from the Coordinator. Coordinator, apart from managing the network and taking part in network operations, also interacts with the Network Manager application via serial communication. The Network Manager (NM) application is implemented in python. The user can choose schedules from the NM CLI interface and the same is sent out to the Coordinator, which further communicates the same to all the nodes in the network.
